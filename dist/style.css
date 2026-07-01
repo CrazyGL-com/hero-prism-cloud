@@ -1,0 +1,38 @@
+crazygl-hero[data-crazygl="prism-cloud"] crazygl-stage {
+	position: absolute;
+	inset: 0;
+	z-index: 0;
+}
+
+.crazygl-prism-cloud-canvas {
+	display: block;
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+}
+
+.crazygl-prism-cloud-vignette {
+	position: absolute;
+	inset: 0;
+	background:
+		radial-gradient(ellipse at 50% 120%, rgba(0, 0, 0, 0.45), transparent 60%),
+		linear-gradient(to bottom, rgba(0, 0, 0, 0.18), transparent 30%);
+	pointer-events: none;
+}
+
+crazygl-hero[data-crazygl="prism-cloud"] crazygl-content { position: absolute; inset: 0; z-index: 1;
+	min-height: 100%;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	color: white;
+}
+
+crazygl-hero[data-crazygl="prism-cloud"] crazygl-heading {
+	text-shadow: 0 4px 40px rgba(0, 0, 0, 0.55);
+}
+
+crazygl-hero[data-crazygl="prism-cloud"] crazygl-subheading {
+	color: rgba(255, 255, 255, 0.78);
+}
